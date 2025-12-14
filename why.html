@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Why Choose Us</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0b1b34 0%, #142a4f 100%);
+      color: #ffffff;
+    }
+
+    .section {
+      width: 1200px;
+      height: 650px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      padding: 60px;
+      position: relative;
+    }
+
+    .left {
+      width: 50%;
+      padding-right: 40px;
+    }
+
+    .tagline {
+      font-size: 14px;
+      color: #6ea8ff;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+    }
+
+    .heading {
+      font-size: 44px;
+      font-weight: 600;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .heading span {
+      color: #f2c94c;
+    }
+
+    .description {
+      font-size: 15px;
+      line-height: 1.6;
+      color: #cfd8e3;
+      max-width: 420px;
+      margin-bottom: 40px;
+    }
+
+    .progress-group {
+      margin-bottom: 30px;
+    }
+
+    .progress-title {
+      font-size: 14px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .progress-bar {
+      width: 360px;
+      height: 6px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.15);
+      position: relative;
+    }
+
+    .progress-fill.pink {
+      width: 65%;
+      height: 6px;
+      background: linear-gradient(90deg, #ff6ea8, #ff9bbf);
+      border-radius: 10px;
+    }
+
+    .progress-fill.blue {
+      width: 75%;
+      height: 6px;
+      background: linear-gradient(90deg, #4da3ff, #7cc4ff);
+      border-radius: 10px;
+    }
+
+    .bottom {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .btn {
+      background: #4da3ff;
+      color: #ffffff;
+      padding: 12px 26px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 500;
+      border: none;
+      cursor: pointer;
+    }
+
+    .author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .author img {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+    }
+
+    .author-name {
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .author-role {
+      font-size: 12px;
+      color: #cfd8e3;
+    }
+
+    .right {
+      width: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .image-box {
+      width: 480px;
+      height: 520px;
+      border-radius: 12px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .image-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .badge {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 46px;
+      height: 46px;
+      background: #3cb371;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .badge::after {
+      content: "✓";
+      color: #ffffff;
+      font-size: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="section">
+    <div class="left">
+      <div class="tagline">— Why Chooses Us —</div>
+
+      <div class="heading">
+        Elevate Growth <span>with Our</span><br>
+        <span>Cutting-Edge</span> ITSolutions<br>
+        for Success
+      </div>
+
+      <div class="description">
+        Innovating and empowering businesses with tailored solutions for success and growth. Innovating and empowering
+      </div>
+
+      <div class="progress-group">
+        <div class="progress-title">Camping Launches</div>
+        <div class="progress-bar">
+          <div class="progress-fill pink"></div>
+        </div>
+      </div>
+
+      <div class="progress-group">
+        <div class="progress-title">Innovation Design</div>
+        <div class="progress-bar">
+          <div class="progress-fill blue"></div>
+        </div>
+      </div>
+
+      <div class="bottom">
+        <button class="btn">About Us →</button>
+
+        <div class="author">
+          <img src="https://i.pravatar.cc/100?img=12" alt="">
+          <div>
+            <div class="author-name">Thomas Alison</div>
+            <div class="author-role">Founder & CEO</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="image-box">
+        <div class="badge"></div>
+        <img src="why choose us.JPG" alt="">
+      </div>
+    </div>
+  </div>
+</body>
+</html>

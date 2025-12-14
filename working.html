@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Working Process</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{overflow-x:hidden}
+body{
+  font-family:'Poppins',sans-serif;
+  background:#071a2d;
+  color:#fff;
+}
+
+/* ===== DESKTOP BASE (UNCHANGED DESIGN) ===== */
+.section{
+  max-width:1400px;
+  width:100%;
+  height:720px;
+  margin:0 auto;
+  position:relative;
+  background:url('./assets/working/process-two-bg.jpg') center/cover no-repeat;
+  overflow:hidden;
+}
+.working-overlay{
+  position:absolute;
+  inset:0;
+  background:#000000ac;
+  z-index:1;
+}
+.bg-lines{
+  position:absolute;
+  inset:0;
+  background:url('working.JPG') center/cover no-repeat;
+  opacity:.15;
+}
+.header{
+  text-align:center;
+  padding-top:60px;
+  position:relative;
+  z-index:2;
+}
+.header small{
+  color:#4da3ff;
+  letter-spacing:1px;
+}
+.header h1{
+  font-size:42px;
+  font-weight:600;
+  margin-top:10px;
+}
+.header h1 span{color:#f2c94c}
+
+.process{
+  position:relative;
+  z-index:2;
+  width:100%;
+  height:500px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 120px;
+}
+.step{
+  width:320px;
+  text-align:center;
+}
+.circle{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  margin:0 auto 20px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  font-weight:600;
+}
+.step1 .circle{background:linear-gradient(135deg,#4da3ff,#7cc4ff)}
+.step2 .circle{background:linear-gradient(135deg,#ff6ea8,#ffb3d5)}
+.step3 .circle{background:linear-gradient(135deg,#4da3ff,#7cc4ff)}
+
+.step h3{font-size:20px;margin-bottom:10px}
+.step p{
+  font-size:14px;
+  line-height:1.6;
+  color:#cfd8e3;
+}
+
+.arrow{
+  position:absolute;
+  top:50%;
+  width:260px;
+  height:80px;
+}
+.arrow.one{left:360px}
+.arrow.two{right:360px;transform:scaleX(-1)}
+.arrow svg{width:100%;height:100%}
+
+.side-image{
+  position:absolute;
+  left:0;
+  top:140px;
+  width:360px;
+  height:460px;
+  background:url('working.JPG') left center/contain no-repeat;
+  opacity:.85;
+}
+
+.back-top{
+  position:absolute;
+  right:20px;
+  bottom:40px;
+  writing-mode:vertical-rl;
+  transform:rotate(180deg);
+  color:#f2c94c;
+  font-size:12px;
+  letter-spacing:2px;
+  z-index:2;
+}
+
+/* ===== RESPONSIVE (DESIGN SAME, STACK ONLY) ===== */
+@media(max-width:1200px){
+  .process{padding:0 60px}
+  .arrow.one{left:300px}
+  .arrow.two{right:300px}
+}
+
+@media(max-width:992px){
+  .section{height:auto;padding-bottom:80px}
+  .side-image{display:none}
+  .process{
+    flex-direction:column;
+    height:auto;
+    gap:60px;
+    padding:60px 40px;
+  }
+  .arrow{display:none}
+}
+
+@media(max-width:576px){
+  .header h1{font-size:30px}
+  .step{width:100%}
+  .step h3{font-size:18px}
+  .step p{font-size:13px}
+}
+</style>
+</head>
+
+<body>
+<div class="section">
+  <div class="working-overlay"></div>
+  <div class="bg-lines"></div>
+
+  <div class="header">
+    <small>— Working Process —</small>
+    <h1>Our Seamless Process<br><span>From Concept to Creation</span></h1>
+  </div>
+
+  <div class="side-image"></div>
+
+  <div class="process">
+    <div class="step step1">
+      <div class="circle">01</div>
+      <h3>Research & Discovery</h3>
+      <p>We begin by understanding your needs, goals, and vision.
+         Through brainstorming sessions and strategic planning.</p>
+    </div>
+
+    <div class="step step2">
+      <div class="circle">02</div>
+      <h3>Design and Development</h3>
+      <p>Once the strategy is in place, we move to designing and
+         developing your vision. Our team collaborates closely.</p>
+    </div>
+
+    <div class="step step3">
+      <div class="circle">03</div>
+      <h3>Testing and Launch</h3>
+      <p>Before going live, we rigorously test to ensure optimal
+         functionality. After quality checks, we launch.</p>
+    </div>
+
+    <div class="arrow one">
+      <svg viewBox="0 0 300 100">
+        <path d="M10 50 C120 10 180 10 290 50" stroke="#ff6ea8" stroke-width="2"/>
+        <polygon points="285,45 295,50 285,55" fill="#ff6ea8"/>
+      </svg>
+    </div>
+
+    <div class="arrow two">
+      <svg viewBox="0 0 300 100">
+        <path d="M10 50 C120 10 180 10 290 50" stroke="#4da3ff" stroke-width="2"/>
+        <polygon points="285,45 295,50 285,55" fill="#4da3ff"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="back-top">GO BACK TOP</div>
+</div>
+</body>
+</html>
